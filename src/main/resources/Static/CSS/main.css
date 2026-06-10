@@ -1,0 +1,567 @@
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+}
+
+header .inner {
+    height: 90px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 80px;
+
+    background: black;
+    backdrop-filter: blur(10px);
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+}
+
+section {
+    min-height: 100vh;
+    scroll-snap-align: start;
+}
+
+.logo-text{
+    color: white;
+    font-size: 28px;
+    font-weight: 700;
+}
+#to-top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 42px;
+    height: 42px;
+
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+
+    background-color: #333;
+    color: white;
+
+    border: 2px solid white;
+    border-radius: 10px;
+
+    cursor: pointer;
+}
+
+#to-top:hover {
+    background-color: skyblue;
+    border-color: skyblue;
+}
+
+.scroll-bar {
+    width: 200px;
+    height: 20px;
+
+    background: white;
+
+    margin-left: 20px;
+
+    border-radius: 999px;
+
+    overflow: hidden;
+}
+
+.scroll-fill {
+    width: 0%;
+    height: 100%;
+
+    background: skyblue;
+
+    transition: width .1s;
+}
+
+body {
+    background-color: black;
+}
+header .logo {
+    display: flex;
+    align-items: center;
+}
+
+header .logo .logo-text {
+    font-size: 42px;
+    font-weight: 900;
+    letter-spacing: 12px;
+    color: white;
+}
+
+header nav ul {
+    display: flex;
+    gap: 50px;
+    list-style: none;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    transition: .3s;
+}
+
+header nav a:hover {
+    opacity: .6;
+}
+
+.visual {
+    height: 100vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.visual h1 {
+    font-size: 100px;
+    font-weight: 700;
+    line-height: .9;
+    letter-spacing: -6px;
+    color: black;
+}
+
+.visual h1 a {
+    text-decoration: none;
+    color: black;
+    transition: .3s;
+}
+
+.visual h1 a:hover {
+    opacity: .5;
+}
+
+.visual .visual-text {
+    position: relative;
+    z-index: 2;
+}
+
+.visual .video-box {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.visual .video-box iframe {
+    width: 100%;
+    height: 100%;
+    transform: scale(1.3);
+    filter: grayscale(40%);
+}
+
+.visual .video-box iframe {
+    pointer-events: none;
+}
+
+.motto {
+    height: 100vh;
+    background-image: url(../images/4kblack2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.motto h2 span {
+    display: inline-block;
+    color: white;
+    font-size: 60px;
+    font-weight: 700;
+
+    opacity: 0;
+    transform: translateY(50px);
+
+    transition: 1s;
+}
+
+.motto:hover h2 span {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.about {
+    min-height: 100vh;
+    padding: 150px 120px;
+
+    background-image: url("../images/4kwhite.webp");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    position: relative;
+}
+.about-title h2 {
+    font-size: 100px;
+    margin-bottom: 100px;
+}
+
+.about-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.about-intro h1 {
+    font-size: 80px;
+    line-height: 1.1;
+    font-weight: 700;
+}
+
+.about-intro span {
+    font-style: italic;
+    display: inline-block;
+    transition: .4s;
+    cursor: pointer;
+}
+
+.about-intro span:hover {
+    transform: translateY(-10px);
+    letter-spacing: 8px;
+}
+
+.about-intro p {
+    margin-top: 40px;
+    font-size: 24px;
+    line-height: 1.6;
+}
+
+.about-info {
+    width: 350px;
+}
+
+.info-box {
+    margin-bottom: 60px;
+    transition: .4s;
+    cursor: pointer;
+}
+
+.info-box:hover {
+    padding-left: 20px;
+}
+
+.info-box h3 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.info-box:hover h3 {
+    letter-spacing: 5px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.visual-text a:hover {
+    opacity: .6;
+}
+
+.experience {
+    min-height: 100vh;
+    padding: 150px 120px;
+
+    background-image: url("../images/darkback.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    position: relative;
+    overflow: hidden;
+}
+
+.experience-title h2 {
+    color: white;
+    font-size: 100px;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 100px;
+
+    display: inline-block;
+    transition: .4s;
+    cursor: pointer;
+}
+
+.experience-title h2:hover {
+    transform: translateY(-10px);
+    letter-spacing: 8px;
+}
+
+.experience-list {
+    width: 100%;
+}
+
+.experience-item {
+    display: flex;
+    justify-content: space-between;
+
+    padding: 50px 0;
+
+    border-top: 1px solid rgba(255,255,255,.2);
+}
+
+.experience-item:last-child {
+    border-bottom: 1px solid rgba(255,255,255,.2);
+}
+
+.year {
+    color: white;
+    font-size: 120px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.experience-info {
+    color: white;
+    width: 650px;
+    transition: .4s;
+}
+
+.experience-info h3 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    transition: .4s;
+}
+
+.experience-info p {
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.experience-info:hover {
+    transform: translateX(20px);
+}
+
+.experience-info:hover h3 {
+    letter-spacing: 4px;
+}
+
+.certificate {
+    min-height: 100vh;
+    padding: 150px 120px;
+
+    background-image: url("../images/black4k.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+
+    position: relative;
+}
+
+.certificate-title h2 {
+    font-size: 180px;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 120px;
+    color: white;
+
+    display: inline-block;
+    transition: .4s;
+    cursor: pointer;
+}
+
+.certificate-title h2:hover {
+    transform: translateY(-10px);
+    letter-spacing: 8px;
+}
+
+
+.certificate-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+
+    padding: 80px 0;
+
+    transition: .4s;
+    position: relative;
+}
+
+.certificate-item h3 {
+    font-size: 220px;
+    line-height: 1;
+    font-weight: 700;
+
+    color: white;
+
+    transition: .4s;
+    cursor: pointer;
+}
+
+.certificate-item h3:hover {
+    transform: translateX(30px);
+}
+
+.certificate-info {
+    width: 500px;
+    color: white;
+}
+
+.certificate-info h4 {
+    font-size: 60px;
+    margin-bottom: 30px;
+}
+
+.certificate-info p {
+    font-size: 24px;
+    line-height: 1.8;
+    opacity: .8;
+    color: white;
+}
+
+.certificate-item:hover {
+    padding-left: 30px;
+}
+
+.certificate-item:hover h3 {
+    color: transparent;
+    -webkit-text-stroke: 2px white;
+}
+
+.certificate-item::after {
+    content: "";
+    position: absolute;
+
+    bottom: -1px;
+    left: 0;
+
+    width: 0;
+    height: 2px;
+
+    background: white;
+
+    transition: .4s;
+}
+
+.certificate-item:hover::after {
+    width: 100%;
+}
+
+.contact {
+    min-height: 60vh;
+    padding: 120px;
+    background-color: #000;
+}
+
+.contact-title h2 {
+    font-size: 160px;
+    line-height: 1;
+    color: white;
+    margin-bottom: 100px;
+}
+
+.contact-wrap {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+
+.contact-card {
+    width: 300px;
+    height: 180px;
+
+    position: relative;
+
+    cursor: pointer;
+
+    transform-style: preserve-3d;
+
+    transition: .8s;
+}
+
+.contact-card:hover {
+    transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    border: 2px solid white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 32px;
+    font-weight: 700;
+
+    backface-visibility: hidden;
+}
+
+.card-front {
+    background-color: black;
+    color: white;
+}
+
+.card-back {
+    background-color: white;
+    color: black;
+
+    transform: rotateY(180deg);
+}
+
+header nav a {
+    position: relative;
+}
+
+header nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+
+    width: 0;
+    height: 2px;
+
+    background: skyblue;
+    transition: .3s;
+}
+
+header nav a:hover::after {
+    width: 100%;
+}
+
+.about-title h2 {
+    transition: .4s;
+}
+
+.about-title h2:hover {
+    letter-spacing: 10px;
+}
+
+.year {
+    transition: .4s;
+}
+
+
+.experience-item:hover .year {
+    color: skyblue;
+    transform: scale(1.1);
+}
