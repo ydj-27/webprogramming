@@ -306,10 +306,6 @@ html {
     letter-spacing: 8px;
 }
 
-.experience-list {
-    width: 100%;
-}
-
 .experience-item {
     display: flex;
     justify-content: space-between;
@@ -328,6 +324,7 @@ html {
     font-size: 120px;
     font-weight: 700;
     line-height: 1;
+    transition: .4s;
 }
 
 .experience-info {
@@ -353,6 +350,11 @@ html {
 
 .experience-info:hover h3 {
     letter-spacing: 4px;
+}
+
+.experience-item:hover .year {
+    color: skyblue;
+    transform: scale(1.1);
 }
 
 .certificate {
@@ -558,10 +560,4 @@ header nav a:hover::after {
 
 .year {
     transition: .4s;
-}
-
-
-.experience-item:hover .year {
-    color: skyblue;
-    transform: scale(1.1);
 }
