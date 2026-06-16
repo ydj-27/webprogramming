@@ -52,16 +52,21 @@ async function loadGithubRepos() {
                     <span>${repo.language ?? "-"}</span>
                 </div>
 
-                <a
-                    href="${repo.html_url}"
-                    target="_blank"
-                    class="repo-link">
-                    GitHub 보기
-                </a>
+                    <a
+                        href="${repo.html_url}"
+                        target="_blank"
+                        class="repo-link">
+                        GitHub 보기
+                    </a>
+                </div>
+            `;
+        });
 
-            </div>
-        `;
-    });
+    } catch (error) {
+
+        console.error(error);
+
+    }
 }
 
 loadGithubRepos();
